@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    overflow: hidden;
+}
+
+.sky {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        to bottom,
+        #020617,
+        #101b39,
+        #263654
+    );
+}
+
+/* Moon */
+
+.moon {
+    width: 150px;
+    height: 150px;
+    background: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 12%;
+    right: 15%;
+    box-shadow:
+        0 0 30px white,
+        0 0 70px #dceaff,
+        0 0 120px #b8d8ff;
+}
+
+/* Stars */
+
+.stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(white 1px, transparent 2px),
+        radial-gradient(#dceaff 1px, transparent 2px);
+    background-size: 80px 80px, 120px 120px;
+    animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* Butterflies */
+
+.butterfly {
+    position: absolute;
+    top: 35%;
+    left: 10%;
+    font-size: 35px;
+    animation: fly 8s infinite alternate ease-in-out;
+}
+
+.butterfly2 {
+    top: 55%;
+    left: 70%;
+    animation-duration: 10s;
+}
+
+.butterfly3 {
+    top: 20%;
+    left: 45%;
+    animation-duration: 7s;
+}
+
+.butterfly4 {
+    top: 70%;
+    left: 25%;
+    animation-duration: 9s;
+}
+
+@keyframes fly {
+    0% {
+        transform: translate(0, 0) rotate(-15deg);
+    }
+    50% {
+        transform: translate(80px, -70px) rotate(15deg);
+    }
+    100% {
+        transform: translate(150px, 30px) rotate(-10deg);
+    }
+}
+
+/* Text */
+
+.content {
+    position: absolute;
+    top: 42%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.content h1 {
+    font-size: 55px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 20px white;
+}
+
+.content p {
+    margin: 20px;
+    font-size: 19px;
+    color: #e4eaff;
+}
+
+button {
+    padding: 13px 30px;
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: white;
+    color: #101b39;
+    box-shadow: 0 0 25px white;
+}
+
+/* Flowers */
+
+.flowers {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 40px;
+    padding: 20px;
+    background: linear-gradient(
+        transparent,
+        #080f20
+    );
+}
